@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 18% 93%;
+    --foreground: 0 0% 7%;
+    --card: 38 14% 88%;
+    --card-foreground: 0 0% 7%;
+    --popover: 40 18% 93%;
+    --popover-foreground: 0 0% 7%;
+    --primary: 87 22% 34%;
+    --primary-foreground: 40 18% 93%;
+    --secondary: 38 14% 88%;
+    --secondary-foreground: 0 0% 7%;
+    --muted: 38 14% 88%;
+    --muted-foreground: 0 0% 40%;
+    --accent: 87 22% 34%;
+    --accent-foreground: 40 18% 93%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 38 10% 80%;
+    --input: 38 10% 80%;
+    --ring: 87 22% 34%;
+    --chart-1: 87 22% 34%;
+    --chart-2: 38 14% 88%;
+    --chart-3: 0 0% 7%;
+    --chart-4: 40 18% 93%;
+    --chart-5: 0 0% 40%;
+    --radius: 0.25rem;
+    --font-heading: 'Instrument Serif', Georgia, serif;
+    --font-body: 'Inter', system-ui, sans-serif;
+    --font-display: 'Instrument Serif', Georgia, serif;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground font-body;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.font-serif-display {
+  font-family: 'Instrument Serif', Georgia, serif;
+}
+
+.text-caption {
+  font-size: 0.75rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  font-weight: 500;
+}
