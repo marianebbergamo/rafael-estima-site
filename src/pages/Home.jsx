@@ -1,32 +1,36 @@
 import React from "react";
-import Navbar from "@/components/landing/Navbar";
-import HeroSection from "@/components/landing/HeroSection";
-import AboutSection from "@/components/landing/AboutSection";
-import PillarsSection from "@/components/landing/PillarsSection";
-import AreasSection from "@/components/landing/AreasSection";
-import ServicesSection from "@/components/landing/ServicesSection";
-import MethodSection from "@/components/landing/MethodSection";
-import TestimonialsSection from "@/components/landing/TestimonialsSection";
-import ConversionSection from "@/components/landing/ConversionSection";
-import ConversionDock from "@/components/landing/ConversionDock";
-import WhatsAppButton from "@/components/landing/WhatsAppButton";
-import Footer from "@/components/landing/Footer";
+import "@/landing.css";
+import {
+  Areas,
+  Career,
+  Footer,
+  Hero,
+  Method,
+  Navbar,
+  Testimonials,
+  Today,
+  WhatsAppFloat,
+} from "@/components/landing/Sections";
+import Contact from "@/components/landing/Contact";
 
 export default function Home() {
   return (
-    <div className="min-h-screen bg-[#F2F0E9]">
+    <div className="re">
+      <a href="#contato" className="re-skip">
+        Ir para o contato
+      </a>
       <Navbar />
-      <HeroSection />
-      <AboutSection />
-      <PillarsSection />
-      <AreasSection />
-      <ServicesSection />
-      <MethodSection />
-      <TestimonialsSection />
-      <ConversionSection />
+      <main>
+        <Hero />
+        <Career />
+        <Today />
+        <Areas />
+        <Method />
+        <Testimonials />
+        <Contact />
+      </main>
       <Footer />
-      <ConversionDock />
-      <WhatsAppButton />
+      <WhatsAppFloat />
     </div>
   );
 }
