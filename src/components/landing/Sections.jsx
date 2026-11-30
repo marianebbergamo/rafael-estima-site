@@ -61,7 +61,7 @@ export function Navbar() {
             </a>
           ))}
         </nav>
-        <a href="#contato" className="re-btn re-btn--light re-btn--sm">
+        <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="re-btn re-btn--light re-btn--sm">
           Agendar conversa
         </a>
       </div>
@@ -81,7 +81,7 @@ export function Hero() {
             que precisam crescer com margem, estrutura e execução.
           </p>
           <div className="re-hero__cta">
-            <a href="#contato" className="re-btn re-btn--light">
+            <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="re-btn re-btn--light">
               Agendar uma conversa
             </a>
             <a href="#trajetoria" className="re-btn re-btn--ghost">

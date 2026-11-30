@@ -194,30 +194,6 @@
   border-color: var(--paper);
 }
 
-.re-btn--olive {
-  background: var(--olive);
-  color: var(--paper);
-}
-
-.re-btn--olive:hover {
-  background: var(--olive-deep);
-}
-
-.re-btn--olive:disabled {
-  opacity: 0.6;
-  cursor: progress;
-}
-
-.re-btn--outline {
-  border-color: var(--line);
-  color: var(--text);
-  background: transparent;
-}
-
-.re-btn--outline:hover {
-  border-color: var(--text);
-}
-
 /* ---------- Navegação ---------- */
 
 .re-nav {
@@ -842,11 +818,6 @@
   color: var(--paper);
 }
 
-.re-contact__grid {
-  display: grid;
-  gap: 2.5rem;
-}
-
 .re-contact__intro p {
   margin: 1.5rem 0 0;
   font-family: var(--serif);
@@ -863,112 +834,6 @@
 .re-contact__intro .re-contact__social {
   font-family: var(--display);
   font-size: 1rem;
-}
-
-.re-form {
-  background: var(--paper);
-  color: var(--text);
-  border-radius: 8px;
-  padding: clamp(1.5rem, 3.5vw, 2.5rem);
-}
-
-.re-form__grid {
-  display: grid;
-  gap: 1.1rem 1.25rem;
-  margin-bottom: 1.5rem;
-}
-
-.re-field {
-  display: grid;
-  gap: 0.4rem;
-}
-
-.re-field > span {
-  font-size: 0.92rem;
-  font-weight: 600;
-}
-
-.re-field em {
-  font-style: normal;
-  font-weight: 400;
-  color: var(--muted);
-}
-
-.re-field input,
-.re-field select,
-.re-field textarea {
-  width: 100%;
-  min-height: 3rem;
-  padding: 0.7rem 0.85rem;
-  border: 1.5px solid rgba(28, 30, 23, 0.28);
-  border-radius: 6px;
-  background: #fbfaf6;
-  color: var(--text);
-  font: inherit;
-  font-size: 1rem;
-}
-
-.re-field textarea {
-  resize: vertical;
-}
-
-.re-field input:focus,
-.re-field select:focus,
-.re-field textarea:focus {
-  outline: 2px solid var(--olive);
-  outline-offset: 1px;
-  border-color: var(--olive);
-}
-
-.re-form .re-btn {
-  width: 100%;
-}
-
-.re-form__note {
-  margin: 0.9rem 0 0;
-  font-size: 0.88rem;
-  color: var(--muted);
-}
-
-.re-form__error {
-  margin: 0 0 1rem;
-  padding: 0.8rem 1rem;
-  border-radius: 6px;
-  background: #f6dcd5;
-  color: #6b1d0f;
-  font-size: 0.95rem;
-}
-
-.re-form--done {
-  align-self: start;
-}
-
-.re-form--done p {
-  margin: 0.75rem 0 1.5rem;
-  color: var(--muted);
-}
-
-@media (min-width: 640px) {
-  .re-form__grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .re-form__wide {
-    grid-column: 1 / -1;
-  }
-}
-
-@media (min-width: 1000px) {
-  .re-contact__grid {
-    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
-    gap: 4.5rem;
-    align-items: start;
-  }
-
-  .re-contact__intro {
-    position: sticky;
-    top: 6.5rem;
-  }
 }
 
 /* ---------- Rodapé ---------- */

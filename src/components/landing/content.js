@@ -161,20 +161,3 @@ export const VIDEOS = [
   "Fg3w6_DRdrM",
   "4Ek4TcvRDW8",
 ];
-
-export const REVENUE_OPTIONS = [
-  "Até R$ 100 mil",
-  "R$ 100 mil a R$ 500 mil",
-  "R$ 500 mil a R$ 1 milhão",
-  "R$ 1 milhão a R$ 5 milhões",
-  "Acima de R$ 5 milhões",
-];
-
-export const REFERRAL_OPTIONS = [
-  "Instagram",
-  "LinkedIn",
-  "Indicação",
-  "Evento ou palestra",
-  "Google",
-  "Outro",
-];
