@@ -12,6 +12,7 @@ import {
   WhatsAppFloat,
 } from "@/components/landing/Sections";
 import Contact from "@/components/landing/Contact";
+import Results from "@/components/landing/Results";
 
 export default function Home() {
   return (
@@ -24,6 +25,7 @@ export default function Home() {
         <Hero />
         <Career />
         <Today />
+        <Results />
         <Areas />
         <Method />
         <Testimonials />
